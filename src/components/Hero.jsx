@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import logo from '../assets/logo.jpg';
 import rollsCrujientes from '../assets/fotos/rolls-crujientes.jpg';
 import chefNigiri from '../assets/fotos/chef-nigiri.jpg';
-import tacos from '../assets/fotos/tacos.jpg';
 import entrantes from '../assets/fotos/entrantes.jpg';
 import chefRoll from '../assets/fotos/chef-roll.jpg';
 
@@ -10,7 +9,6 @@ import chefRoll from '../assets/fotos/chef-roll.jpg';
 // src + punto focal (object-position) para que el recorte no corte el plato
 const IMAGES = [
   { src: rollsCrujientes, pos: '50% 50%' },
-  { src: tacos,           pos: '50% 62%' },
   { src: chefNigiri,      pos: '55% 50%' },
   { src: entrantes,       pos: '50% 68%' },
   { src: chefRoll,        pos: '40% 60%' },
