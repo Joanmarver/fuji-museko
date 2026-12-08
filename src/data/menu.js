@@ -42,9 +42,9 @@ export const menuItems = {
     { name: 'Wakame', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['gluten', 'sesamo'] },
     { name: 'Ensalada Italiano', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['mostaza', 'lacteos', 'huevo'] },
     { name: 'Ensalada Español', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['pescado'] },
-    { name: 'Ensaladilla Rusa', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['gluten', 'huevo', 'pescado'] },
     { name: 'Arroz Blanco', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['sesamo'] },
     { name: 'Pulpo Gallego', desc: '', price: 'Incluido', badge: 'Noche · Finde · Festivo', spicy: false, allergens: ['moluscos'] },
+    { name: 'Rollitos Vietnamitas De Mango 2ud', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['huevo', 'sesamo'] },
   ],
   fritos: [
     { name: 'Tempura De Langostino', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['gluten', 'crustaceos', 'huevo', 'soja', 'mostaza'] },
@@ -85,6 +85,7 @@ export const menuItems = {
     { name: 'Arroz Con Pollo Teriyaki', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['gluten', 'soja', 'sesamo'] },
     { name: 'Arroz Con Gamba Agripicante', desc: '', price: 'Incluido', badge: null, spicy: true, allergens: ['gluten', 'crustaceos', 'soja', 'sesamo'] },
     { name: 'Arroz Con Ternera', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['gluten', 'soja', 'sesamo'] },
+    { name: 'Cerdo Crujiente Con Salsa Agridulce', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: [] },
   ],
   plancha: [
     { name: 'Pincho De Gamba', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['crustaceos'] },
@@ -95,6 +96,8 @@ export const menuItems = {
     { name: 'Taco De Montaña Y Mar', desc: '', price: 'Incluido', badge: null, spicy: true, allergens: ['gluten', 'soja', 'sesamo', 'mostaza', 'frutosSecos', 'sulfitos', 'huevo', 'crustaceos'] },
     { name: 'Taco De Montaña', desc: '', price: 'Incluido', badge: null, spicy: true, allergens: ['gluten', 'soja', 'sesamo', 'mostaza', 'frutosSecos', 'sulfitos', 'huevo', 'lacteos'] },
     { name: 'Taco De Pato Pekín', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['gluten', 'soja', 'sesamo'] },
+    { name: 'Taco De Pulpo Gallego', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['gluten', 'huevo', 'lacteos', 'moluscos'] },
+    { name: 'Taco De Cuatro Quesos', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['gluten', 'frutosSecos', 'lacteos'] },
     { name: 'Sepia', desc: '', price: 'Incluido', badge: 'Noche · Finde · Festivo', spicy: false, allergens: ['gluten', 'soja', 'moluscos'] },
     { name: 'Almejas', desc: '', price: 'Incluido', badge: 'Noche · Finde · Festivo', spicy: false, allergens: ['moluscos'] },
     { name: 'Navajas', desc: '', price: 'Incluido', badge: 'Noche · Finde · Festivo', spicy: false, allergens: ['moluscos'] },
@@ -108,6 +111,8 @@ export const menuItems = {
     { name: 'Yakitori De Pollo', desc: '', price: 'Incluido', badge: 'Noche · Finde · Festivo', spicy: false, allergens: ['soja', 'gluten', 'sesamo'] },
     { name: 'Gamba Ajillo', desc: '', price: 'Incluido', badge: 'Noche · Finde · Festivo', spicy: false, allergens: ['crustaceos'] },
     { name: 'Angulas Al Ajillo', desc: '', price: 'Incluido', badge: 'Noche · Finde · Festivo', spicy: false, allergens: ['gluten', 'huevo', 'moluscos', 'soja', 'crustaceos', 'pescado'] },
+    { name: 'Arroz Con Anguila Kabayaki', desc: '', price: 'Incluido', badge: 'Noche · Finde · Festivo', spicy: false, allergens: ['gluten', 'soja', 'pescado', 'sesamo'] },
+    { name: 'Entrecot De Ternera 300g Maduración 7 Días', desc: '', price: 'Incluido', badge: 'Noche · Finde · Festivo', spicy: false, allergens: [] },
   ],
   sashimi: [
     { name: 'Sashimi Sake', desc: '', price: 'Incluido', badge: null, spicy: false, allergens: ['pescado'] },
